@@ -1,0 +1,28 @@
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java build files
+target/
+build/
+out/
+
+# Logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Spring Boot configuration containing secrets
+**/application.yml
+**/application.yaml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
